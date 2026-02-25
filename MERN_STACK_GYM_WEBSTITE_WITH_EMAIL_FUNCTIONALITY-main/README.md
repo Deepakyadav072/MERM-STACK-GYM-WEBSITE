@@ -1,7 +1,7 @@
 # 🏋️‍♂️ Gym Website - MERN Stack
 
 A modern, fully-functional gym website built with the MERN stack (MongoDB, Express, React, Node.js) featuring email functionality, BMI calculator, and responsive design.
-
+![image alt](https://github.com/Deepakyadav072/MERM-STACK-GYM-WEBSITE/blob/88f28a2e2df2f5f82379b0f75ccf1d5b64b15b52/MERN_STACK_GYM_WEBSTITE_WITH_EMAIL_FUNCTIONALITY-main/GYM%20WEBSITE.jpeg)
 ## ⭐️ Features
 
 ### 🎯 Frontend Features
