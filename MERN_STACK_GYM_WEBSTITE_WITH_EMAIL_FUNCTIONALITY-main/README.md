@@ -2,7 +2,7 @@
 
 A modern, fully-functional gym website built with the MERN stack (MongoDB, Express, React, Node.js) featuring email functionality, BMI calculator, and responsive design.
 
-## 🌟 Features
+## ⭐️ Features
 
 ### 🎯 Frontend Features
 - **Modern React UI** with Vite for fast development
@@ -52,7 +52,7 @@ A modern, fully-functional gym website built with the MERN stack (MongoDB, Expre
 - npm or yarn
 - Gmail account (for email functionality)
 
-### 1. Clone the Repository
+### 1. Clone Repository
 ```bash
 git clone <repository-url>
 cd MERN_STACK_GYM_WEBSTITE_WITH_EMAIL_FUNCTIONALITY-main
@@ -153,8 +153,8 @@ POST /send/mail
 Content-Type: application/json
 
 {
-  "name": "John Doe",
-  "email": "john@example.com",
+  "name": "deepak",
+  "email": "dy3890453@gmail.com"
   "message": "I'm interested in personal training"
 }
 ```
@@ -253,9 +253,6 @@ npm start
 4. Test thoroughly
 5. Submit a pull request
 
-## 📝 License
-
-This project is licensed under the MIT License.
 
 ## 🆘 Troubleshooting
 
@@ -282,3 +279,4 @@ Your gym website is now fully functional with:
 - ✅ Professional design
 
 **Start building your gym's online presence today!** 💪
+
